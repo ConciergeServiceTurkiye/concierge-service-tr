@@ -1,128 +1,27 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>Private City Tours | Concierge Service Türkiye</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Private luxury city tours in Istanbul. Chauffeured or walking tours, food tours, Bosphorus experiences and tailor-made itineraries.">
-
-  <link rel="canonical" href="https://www.conciergeservice.com.tr/guidetours.html"><meta property="og:type" content="website"><meta property="og:title" content="Private City Tours | Concierge Service Türkiye"><meta property="og:description" content="Private luxury city tours in Istanbul. Chauffeured or walking tours, food tours, Bosphorus experiences and tailor-made itineraries."><meta property="og:url" content="https://www.conciergeservice.com.tr/guidetours.html"><meta property="og:site_name" content="Concierge Service Türkiye"><meta name="twitter:card" content="summary_large_image">
-<!-- CSS -->
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/guidetours.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":{"@id":"https://www.conciergeservice.com.tr/"}},{"@type":"ListItem","position":2,"name":"Private Guided Tours in Istanbul","item":{"@id":"https://www.conciergeservice.com.tr/guidetours.html"}}]}</script></head>
-<body>
-
-<!-- NAVBAR -->
-<div id="navbarInclude"></div>
-
-<!-- HERO -->
-<section class="guidetours-hero">
-  <div class="seo-headings">
-  <h1>Private Guided Tours in Istanbul</h1>
-  <h2>Personalized Experiences with Local Experts</h2>
-  </div>
-  <div class="hero-inner">
-    <div class="guide-cards-title">Private City Tours</div>
-    <div class="guide-cards-subline">Chauffeured • Walking • Culinary • Tailor-Made Experiences</div>
-  </div>
-</section>
-
-<!-- FILTERS -->
-<section class="tour-filters">
-  <button class="filter-btn active" data-filter="all">All Tours</button>
-  <button class="filter-btn" data-filter="half">Half Day</button>
-  <button class="filter-btn" data-filter="full">Full Day</button>
-  <button class="filter-btn" data-filter="food">Food</button>
-  <button class="filter-btn" data-filter="bosphorus">Bosphorus</button>
-</section>
-
-<!-- TOURS GRID -->
-<section class="tours-grid" id="tourGrid">
-
-  <div class="tour-card full" data-tour="oldcity" data-theme="gold">
-    <h3 class="tour-title">Old City Private Tour</h3>
-    <p>Sultanahmet, Topkapi Palace, Hagia Sophia and Basilica Cistern with private chauffeur or walking option.</p>
-    <span class="tour-tag">Chauffeured / Walking</span>
-    <a href="guidetourform.html?tour=Old+City+Private+Tour" class="tour-btn">Request Tour</a>
-  </div>
-
-  <div class="tour-card full" data-tour="highlights" data-theme="emerald">
-    <h3 class="tour-title">Istanbul Highlights Tour</h3>
-    <p>Full day experience covering Old City, Bosphorus line and panoramic viewpoints.</p>
-    <span class="tour-tag">Full Day</span>
-    <a href="guidetourform.html?tour=Istanbul+Highlights+Tour" class="tour-btn">Request Tour</a>
-  </div>
-
-  <div class="tour-card half bosphorus" data-tour="bosphorus" data-theme="blue">
-    <h3 class="tour-title">Bosphorus Shore Experience</h3>
-    <p>Ortakoy, Bebek, Arnavutkoy and scenic coastal drives with photo stops.</p>
-    <span class="tour-tag">Half Day</span>
-    <a href="guidetourform.html?tour=Bosphorus+Shore+Experience" class="tour-btn">Request Tour</a>
-  </div>
-
-  <div class="tour-card half food" data-tour="streetfood" data-theme="wine">
-    <h3 class="tour-title">Street Food Discovery</h3>
-    <p>Local flavors in Eminonu, Karakoy or Kadikoy guided by culinary experts.</p>
-    <span class="tour-tag">Food Tour</span>
-    <a href="guidetourform.html?tour=Street+Food+Discovery" class="tour-btn">Request Tour</a>
-  </div>
-
-  <div class="tour-card full food" data-tour="cuisine" data-theme="copper">
-    <h3 class="tour-title">Turkish Cuisine Experience</h3>
-    <p>Handpicked restaurants showcasing traditional Turkish cuisine and meze culture.</p>
-    <span class="tour-tag">Gastronomy</span>
-    <a href="guidetourform.html?tour=Turkish+Cuisine+Experience" class="tour-btn">Request Tour</a>
-  </div>
-
-  <div class="tour-card half" data-tour="asian" data-theme="purple">
-    <h3 class="tour-title">Asian Side Tour</h3>
-    <p>Discover Kadikoy, Moda, Camlica Hill and Uskudar’s waterfront.</p>
-    <span class="tour-tag">Half Day</span>
-    <a href="guidetourform.html?tour=Asian+Side+Tour" class="tour-btn">Request Tour</a>
-  </div>
-
-</section>
-
-<!-- WHATSAPP -->
-<a href="https://wa.me/905344888624" class="whatsapp-fixed" target="_blank" title="Chat with Concierge on WhatsApp">
-  <img src="assets/whatsapp.png" alt="WhatsApp">
-</a>
-
-<!-- FOOTER -->
-<div id="footerInclude"></div>
-
-  <div class="tour-detail-modal" id="tourDetailModal">
-  <div class="tour-detail-overlay"></div>
-
-  <div class="tour-detail-content">
-    <span class="close-tour-detail">&times;</span>
-
-    <div class="tour-detail-image">
-      <img id="tourDetailImg" src="assets/oldcityprivatetour.jpg" alt="oldcityprivatetour">
-    </div>
-
-    <div class="tour-detail-text">
-      <h2 id="tourDetailTitle"></h2>
-
-      <p id="tourDetailDesc"></p>
-
-      <ul class="tour-detail-highlights" id="tourDetailList"></ul>
-
-      <a href="#" class="tour-detail-btn" id="requestTourBtn"> Request This Tour</a>
-    </div>
-  </div>
-</div>
-
-
-<!-- JS -->
-<script src="js/common.js"></script>
-<script src="js/guidetours.js"></script>
-
-</body>
-</html>
-
-
-
-
-
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Private &amp; Guided Istanbul Tours | Concierge Service Türkiye</title><meta name="description" content="Discover Istanbul on guided Old City, landmark, palace, Fener and Balat, walking and Bosphorus combination tours. Enquire for current schedules and availability.">
+<link rel="canonical" href="https://www.conciergeservice.com.tr/guidetours.html"><meta name="robots" content="index,follow"><meta property="og:type" content="website"><meta property="og:title" content="Private &amp; Guided Istanbul Tours | Concierge Service Türkiye"><meta property="og:description" content="Explore Istanbul's historic landmarks and neighbourhoods with guided experiences arranged around your plans."><meta property="og:url" content="https://www.conciergeservice.com.tr/guidetours.html"><meta property="og:site_name" content="Concierge Service Türkiye"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/velena-experiences.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Guided Istanbul Tours","provider":{"@type":"Organization","name":"Concierge Service Türkiye","url":"https://www.conciergeservice.com.tr/"},"areaServed":{"@type":"City","name":"Istanbul"},"url":"https://www.conciergeservice.com.tr/guidetours.html","description":"Enquiry coordination for guided Istanbul city tours, historic landmarks and cultural experiences."}</script></head>
+<body><div id="navbarInclude"></div><main class="vx-page">
+<section class="vx-hero"><div class="vx-hero-media"><img src="assets/experiences/velena/private-tours/private-guided-istanbul-tours-hero.webp" alt="Istanbul historic peninsula and skyline" onerror="this.style.display='none'"></div><div class="vx-hero-shade"></div><div class="vx-hero-copy"><p class="vx-eyebrow">PRIVATE &amp; GUIDED EXPERIENCES · ISTANBUL</p><h1>See the city.<br><span>Understand its stories.</span></h1><p>Explore Istanbul's imperial landmarks, historic neighbourhoods and vibrant streets with guided experiences. Choose a focused half-day visit or combine the city's highlights into a longer itinerary.</p><div class="vx-actions"><a class="vx-btn vx-btn-primary" href="#tour-options">Explore tours</a><a class="vx-btn vx-btn-ghost" href="#tour-enquiry">Request a tour</a></div></div></section>
+<section class="vx-section vx-intro"><p class="vx-kicker">A CITY OF MANY LAYERS</p><h2>Byzantine, Ottoman<br><span>and unmistakably Istanbul.</span></h2><p>From the monuments of Sultanahmet to the character-filled streets of Fener and Balat, discover the city with context and local insight. Tour format, guide language, transportation, entry tickets and group size depend on the selected programme and are confirmed before booking.</p></section>
+<section class="vx-section" id="tour-options"><div class="vx-heading"><div><p class="vx-kicker">ISTANBUL TOUR COLLECTION</p><h2>Choose the way<br><span>you want to explore.</span></h2></div><p>These experiences are based on the partner's current tour collection. We can check scheduled group options and ask about private or customised arrangements.</p></div>
+<div class="vx-grid">
+<article class="vx-card"><div class="vx-card-media"><img src="assets/experiences/velena/private-tours/istanbul-old-city-tour-hero.webp" alt="Istanbul Old City" loading="lazy" onerror="this.style.display='none'"></div><div class="vx-card-copy"><p class="vx-meta">HALF OR FULL DAY OPTIONS</p><h3>Istanbul Old City Tour</h3><p>Explore the historic peninsula, including the Hippodrome, Blue Mosque, Hagia Sophia, Topkapi Palace and the Grand Bazaar, according to the selected itinerary.</p><a class="vx-link" href="#tour-enquiry" data-vx-tour="Istanbul Old City Tour">Enquire about this tour ↗</a></div></article>
+<article class="vx-card"><div class="vx-card-media"><img src="assets/experiences/velena/private-tours/hagia-sophia-blue-mosque-tour.webp" alt="Hagia Sophia and Blue Mosque" loading="lazy" onerror="this.style.display='none'"></div><div class="vx-card-copy"><p class="vx-meta">MORNING · WALKING TOUR</p><h3>Istanbul Essentials: Blue Mosque &amp; Hagia Sophia</h3><p>A guided introduction to Sultanahmet, the Ancient Hippodrome and two of Istanbul's best-known religious landmarks.</p><a class="vx-link" href="#tour-enquiry" data-vx-tour="Istanbul Essentials Morning Tour">Enquire about this tour ↗</a></div></article>
+<article class="vx-card"><div class="vx-card-media"><img src="assets/experiences/velena/private-tours/half-day-topkapi-harem-grand-bazaar.webp" alt="Topkapi Palace and Grand Bazaar" loading="lazy" onerror="this.style.display='none'"></div><div class="vx-card-copy"><p class="vx-meta">HALF DAY · AFTERNOON</p><h3>Topkapi Palace, Harem &amp; Grand Bazaar</h3><p>Discover the imperial palace and its Harem section, then enjoy time in the historic Grand Bazaar. Ticket inclusions are checked for the selected product.</p><a class="vx-link" href="#tour-enquiry" data-vx-tour="Half-Day Afternoon Topkapi Palace and Grand Bazaar Tour">Enquire about this tour ↗</a></div></article>
+<article class="vx-card"><div class="vx-card-media"><img src="assets/experiences/velena/private-tours/fener-balat-heritage-tour-hero.webp" alt="Fener and Balat historic streets" loading="lazy" onerror="this.style.display='none'"></div><div class="vx-card-copy"><p class="vx-meta">HERITAGE · CULTURE</p><h3>Fener &amp; Balat Heritage Tour</h3><p>Walk through colourful streets and explore the layered cultural heritage of two of Istanbul's most distinctive neighbourhoods.</p><a class="vx-link" href="#tour-enquiry" data-vx-tour="Fener and Balat Heritage Tour">Enquire about this tour ↗</a></div></article>
+<article class="vx-card"><div class="vx-card-media"><img src="assets/experiences/velena/private-tours/multicultural-istanbul-heritage-tour.webp" alt="Istanbul multicultural heritage tour" loading="lazy" onerror="this.style.display='none'"></div><div class="vx-card-copy"><p class="vx-meta">FULL DAY · HERITAGE</p><h3>Multicultural Heritage of Istanbul</h3><p>A wider journey through landmarks and neighbourhoods such as Galata, the city walls, Yedikule, Pierre Loti, Fener and Balat.</p><a class="vx-link" href="#tour-enquiry" data-vx-tour="Multicultural Heritage Tour of Istanbul">Enquire about this tour ↗</a></div></article>
+<article class="vx-card"><div class="vx-card-media"><img src="assets/experiences/velena/private-tours/dolmabahce-bosphorus-cruise-combination.webp" alt="Dolmabahce Palace and Bosphorus cruise" loading="lazy" onerror="this.style.display='none'"></div><div class="vx-card-copy"><p class="vx-meta">PALACE &amp; CRUISE COMBINATION</p><h3>Dolmabahçe Palace &amp; Bosphorus Cruise</h3><p>Combine a guided palace visit with a yacht cruise and, where included in the itinerary, a stop on Istanbul's Asian shore.</p><a class="vx-link" href="#tour-enquiry" data-vx-tour="Dolmabahce Palace and Bosphorus Yacht Cruise">Enquire about this tour ↗</a></div></article>
+<article class="vx-card"><div class="vx-card-media"><img src="assets/experiences/velena/private-tours/istanbul-walking-tour-hero.webp" alt="Walking tour in Istanbul" loading="lazy" onerror="this.style.display='none'"></div><div class="vx-card-copy"><p class="vx-meta">WALKING · CITY DISCOVERY</p><h3>Istanbul Walking Tour</h3><p>Discover the historic centre on foot, with a guide bringing the city's architecture, public spaces and stories to life.</p><a class="vx-link" href="#tour-enquiry" data-vx-tour="Istanbul Walking Tour">Enquire about this tour ↗</a></div></article>
+<article class="vx-card"><div class="vx-card-media"><img src="assets/experiences/velena/private-tours/istanbul-bosphorus-combination-tour.webp" alt="Istanbul city and Bosphorus combination tour" loading="lazy" onerror="this.style.display='none'"></div><div class="vx-card-copy"><p class="vx-meta">CITY &amp; WATER</p><h3>Istanbul Highlights &amp; Bosphorus Cruise</h3><p>Bring together the Old City's historic landmarks and a scenic yacht cruise in one coordinated experience.</p><a class="vx-link" href="#tour-enquiry" data-vx-tour="Istanbul Highlights and Bosphorus Cruise">Enquire about this tour ↗</a></div></article>
+<article class="vx-card"><div class="vx-card-media"><img src="assets/experiences/velena/private-tours/istanbul-layover-tour-hero.webp" alt="Istanbul layover tour" loading="lazy" onerror="this.style.display='none'"></div><div class="vx-card-copy"><p class="vx-meta">TAILORED · TIME-CONSCIOUS</p><h3>Istanbul Layover &amp; Shore Excursions</h3><p>Make a stopover or cruise-port visit count with an itinerary shaped around your available time and confirmed pickup arrangements.</p><a class="vx-link" href="#tour-enquiry" data-vx-tour="Istanbul Layover or Shore Excursion">Enquire about this tour ↗</a></div></article>
+</div><div class="vx-note">The phrase “private tour” is used only where the supplier confirms a private format. Some listed experiences operate as small-group tours. We will confirm the format, guide language, tickets and transport for your request.</div></section>
+<section class="vx-section"><div class="vx-heading"><div><p class="vx-kicker">YOUR EXPERIENCE, STEP BY STEP</p><h2>Thoughtfully planned.<br><span>Clearly confirmed.</span></h2></div></div><div class="vx-process"><div class="vx-step"><span>01</span><h3>Tell us what interests you</h3><p>Choose a tour, date, group size and preferred language.</p></div><div class="vx-step"><span>02</span><h3>We check the programme</h3><p>We verify whether it is shared or private and confirm timings, transport and ticket inclusions.</p></div><div class="vx-step"><span>03</span><h3>Receive your options</h3><p>Review the current price and supplier terms before deciding to proceed.</p></div></div></section>
+<section class="vx-section vx-enquiry" id="tour-enquiry"><div class="vx-enquiry-copy"><p class="vx-kicker">PERSONALISE YOUR ISTANBUL VISIT</p><h2>Tell us what<br><span>you'd like to discover.</span></h2><p>Send your preferred tour and travel details. Our concierge team will check the current options with the partner and get back to you.</p><div class="vx-detail"><b>Private or shared?</b><span>Tell us your preference and we will check which format is available for the selected experience.</span></div><div class="vx-detail"><b>Prices &amp; inclusions</b><span>Final price, entrance fees, transport, guide language and cancellation terms are confirmed before booking.</span></div></div>
+<form class="vx-form" data-vx-enquiry data-category="Istanbul guided tour enquiry"><div class="vx-field"><label>Your name</label><input name="name" autocomplete="name" required placeholder="Full name"></div><div class="vx-field"><label>Email address</label><input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></div>
+<fieldset><legend>Preferred contact method</legend><label><input type="radio" name="preferredMethod" value="WhatsApp" required> WhatsApp</label><label><input type="radio" name="preferredMethod" value="Email" required> Email</label></fieldset>
+<div class="vx-field"><label>Preferred tour</label><select name="tour" id="vxTourChoice" required><option value="">Please select</option><option>Istanbul Old City Tour</option><option>Istanbul Essentials Morning Tour</option><option>Half-Day Afternoon Topkapi Palace and Grand Bazaar Tour</option><option>Fener and Balat Heritage Tour</option><option>Multicultural Heritage Tour of Istanbul</option><option>Dolmabahce Palace and Bosphorus Yacht Cruise</option><option>Istanbul Walking Tour</option><option>Istanbul Highlights and Bosphorus Cruise</option><option>Istanbul Layover or Shore Excursion</option><option>Custom itinerary — please advise</option></select></div><div class="vx-field"><label>Preferred date</label><input name="date" type="date" required></div><div class="vx-field"><label>Number of guests</label><input name="guests" type="number" min="1" max="30" required placeholder="e.g. 2"></div><div class="vx-field"><label>Tour format</label><select name="format"><option>Either private or shared</option><option>Private tour preferred</option><option>Small-group tour preferred</option></select></div><div class="vx-field vx-field-full"><label>Additional details</label><textarea name="message" placeholder="Hotel, preferred language, mobility needs, interests or other requests…"></textarea></div><button type="submit">Send tour enquiry</button><p class="vx-form-status" role="status" aria-live="polite"></p></form></section></main>
+<div id="footerInclude"></div><a href="https://wa.me/905344888624" class="whatsapp-fixed" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"><img src="assets/whatsapp.png" alt=""></a><script src="js/common.js" defer></script><script src="js/velena-experiences.js" defer></script><script>document.querySelectorAll('[data-vx-tour]').forEach(a=>a.addEventListener('click',()=>{const s=document.getElementById('vxTourChoice');if(s)s.value=a.dataset.vxTour}));</script></body></html>
