@@ -37,3 +37,62 @@
 .gt-intro-actions{justify-content:center;margin-top:28px}
 .gt-intro-actions .vx-btn-ghost{background:transparent;color:#f4f0e6!important;border-color:rgba(212,175,85,.65)}
 @media(max-width:600px){.gt-intro-actions{flex-direction:column;align-items:center}.gt-intro-actions .vx-btn{width:min(100%,280px)}}
+
+/* Concierge Service Türkiye button system — match navbar CTA and Airport Transfer vehicle-select. */
+.gt-catalog .gt-intro-actions .vx-btn,
+.gt-catalog .gt-card .vx-link,
+.gt-catalog .vx-form button{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:43px;
+  padding:0 20px;
+  border-radius:24px;
+  text-decoration:none;
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:.5px;
+  text-transform:uppercase;
+  transition:background .25s ease,color .25s ease,border-color .25s ease,box-shadow .25s ease;
+  cursor:pointer;
+}
+.gt-catalog .gt-intro-actions .vx-btn-primary,
+.gt-catalog .vx-form button{
+  background:#d4af37;
+  color:#050505;
+  border:1px solid #d4af37;
+}
+.gt-catalog .gt-intro-actions .vx-btn-primary:hover,
+.gt-catalog .vx-form button:hover{
+  background:#f1d97a;
+  border-color:#f1d97a;
+  color:#090909;
+}
+.gt-catalog .gt-intro-actions .vx-btn-ghost,
+.gt-catalog .gt-card .vx-link{
+  background:transparent;
+  color:var(--gold,#d4af37)!important;
+  border:1px solid rgba(212,175,55,.75);
+}
+.gt-catalog .gt-intro-actions .vx-btn-ghost:hover,
+.gt-catalog .gt-card .vx-link:hover{
+  background:#d4af37;
+  color:#080808!important;
+  box-shadow:0 0 18px rgba(212,175,55,.18);
+}
+.gt-catalog .gt-card .vx-link{
+  width:100%;
+  margin-top:0;
+  padding-top:0;
+  border-top:1px solid rgba(212,175,55,.75);
+}
+.gt-catalog .gt-filter{
+  border-radius:24px;
+}
+.gt-catalog .gt-filter:hover,
+.gt-catalog .gt-filter.is-active{
+  border-radius:24px;
+}
+.gt-catalog .vx-form button{
+  width:100%;
+}
