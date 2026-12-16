@@ -168,7 +168,7 @@
 .gt-card-bottom strong{font-size:25px;color:#e7c66c;letter-spacing:-.03em}
 .gt-card-bottom span{font-size:10px;color:rgba(244,240,230,.58);text-transform:uppercase;letter-spacing:.1em}
 .gt-card-cta{display:flex;justify-content:space-between;align-items:center;padding-top:12px;border-top:1px solid rgba(212,175,85,.55);color:#d4af37;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
-.gt-card-request{display:flex;width:100%;min-height:42px;align-items:center;justify-content:center;margin-top:12px;padding:0 16px;border:1px solid #d4af37;border-radius:24px;background:#d4af37;color:#080808;font:700 11px/1.2 inherit;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;transition:background .2s ease,border-color .2s ease}
+.gt-card-request{display:flex;width:100%;min-height:42px;align-items:center;justify-content:center;margin-top:12px;padding:0 16px;border:1px solid #d4af37;border-radius:24px;background:#d4af37;color:#080808;font-family:inherit;font-size:11px;font-weight:700;line-height:1.2;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;transition:background .2s ease,border-color .2s ease}
 .gt-card-request:hover{background:#f1d97a;border-color:#f1d97a}
 .gt-clickable-card:hover .gt-card-cta{color:#f3df9d}
 .gt-tour-modal[hidden]{display:none}
