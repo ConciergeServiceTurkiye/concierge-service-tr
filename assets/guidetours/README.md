@@ -30,3 +30,16 @@ Recommended format: WebP. Keep the exact filenames below.
 - Tour cards: 1200 × 750 px or larger, landscape 16:10 ratio preferred.
 - Use properly licensed / partner-approved images.
 - Do not rename files unless the corresponding src in guidetours.html is updated.
+
+## Full-Day Private Guided Tour of Historic Istanbul gallery
+
+Upload the following six optimized WebP images to this folder:
+
+- `grand-bazaar-interior.webp`
+- `topkapi-palace-gate.webp`
+- `hippodrome-obelisk.webp`
+- `basilica-cistern.webp`
+- `blue-mosque-interior.webp`
+- `hagia-sophia-interior.webp`
+
+The tour card's collage cover is `full-day-private-guided-tour-historic-istanbul.webp`. The gallery opens from the cover and thumbnail strip.
