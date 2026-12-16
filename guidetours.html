@@ -78,7 +78,7 @@
         <p>Discover the Byzantine and Ottoman heritage of the Historic Peninsula with a professional English-speaking guide. Visit the city's celebrated landmarks, hear the stories behind them and explore at a considered pace.</p>
         <div class="gt-card-facts"><span>English live guide</span><span>Private experience</span><span>6 landmark stops</span></div>
         <div class="gt-card-bottom"><strong>€250</strong><span>per tour</span></div>
-        <span class="gt-card-cta">View tour details <span aria-hidden="true">↗</span></span>
+        <span class="gt-card-cta">View tour details <span aria-hidden="true">↗</span></span><button class="gt-card-request" type="button" data-vx-tour="Full-Day Private Guided Tour of Historic Istanbul">Request this tour</button>
       </div>
     </article>
 
@@ -296,9 +296,22 @@
 <script src="js/common.js" defer></script>
 <script src="js/velena-experiences.js" defer></script>
 <script>
-document.querySelectorAll('[data-vx-tour]').forEach(a=>a.addEventListener('click',()=>{
-  const s=document.getElementById('vxTourChoice');
-  if(s) s.value=a.dataset.vxTour;
+function requestSelectedTour(control){
+  const select=document.getElementById('vxTourChoice');
+  const form=document.querySelector('[data-vx-enquiry]');
+  if(!select||!form)return;
+  select.value=control.dataset.vxTour||'';
+  if(!galleryModal.hidden) galleryModal.hidden=true;
+  if(!tourModal.hidden) closeTourModal();
+  window.setTimeout(()=>{
+    form.scrollIntoView({behavior:'smooth',block:'start'});
+    select.focus({preventScroll:true});
+  },80);
+}
+document.querySelectorAll('[data-vx-tour]').forEach(control=>control.addEventListener('click',event=>{
+  event.preventDefault();
+  event.stopPropagation();
+  requestSelectedTour(control);
 }));
 document.querySelectorAll('.gt-filter').forEach(button=>button.addEventListener('click',()=>{
   const filter=button.dataset.filter;
