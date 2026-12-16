@@ -30,7 +30,10 @@
 @media(max-width:900px){.gt-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.gt-hero{min-height:590px}.gt-grid,.gt-faq-grid{grid-template-columns:1fr}.gt-card h3{min-height:0}.gt-filters{gap:7px}.gt-filter{padding:10px 11px;font-size:9px}}
 
-/* The hero artwork already contains its own headline: avoid duplicating it with HTML copy. */
-.gt-hero .vx-hero-copy>.vx-eyebrow,
-.gt-hero .vx-hero-copy>h1,
-.gt-hero .vx-hero-copy>p:not(.vx-eyebrow){display:none}
+/* The hero artwork carries its own typography; keep the image bright and uncluttered. */
+.gt-hero .vx-hero-media img{opacity:1}
+.gt-hero .vx-hero-shade{background:rgba(0,0,0,.10)}
+.gt-hero .vx-hero-copy{display:none}
+.gt-intro-actions{justify-content:center;margin-top:28px}
+.gt-intro-actions .vx-btn-ghost{background:transparent;color:#f4f0e6!important;border-color:rgba(212,175,85,.65)}
+@media(max-width:600px){.gt-intro-actions{flex-direction:column;align-items:center}.gt-intro-actions .vx-btn{width:min(100%,280px)}}
