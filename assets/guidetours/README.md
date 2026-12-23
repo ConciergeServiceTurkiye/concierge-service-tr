@@ -33,13 +33,13 @@ Recommended format: WebP. Keep the exact filenames below.
 
 ## Full-Day Private Guided Tour of Historic Istanbul gallery
 
-Upload the following six optimized WebP images to this folder:
+Upload the following six gallery images to this folder (formats and filenames as listed):
 
-- `grand-bazaar-interior.webp`
-- `topkapi-palace-gate.webp`
-- `hippodrome-obelisk.webp`
-- `basilica-cistern.webp`
-- `blue-mosque-interior.webp`
-- `hagia-sophia-interior.webp`
+- `grand-bazaar-interior.jpg`
+- `topkapi-palace-gate.avif`
+- `obelisk-hippodrome.jpg`
+- `basilica-cistern.jpg`
+- `blue-mosque-interior.jpg`
+- `hagia-sophia-interior.jpg`
 
 The tour card's collage cover is `full-day-private-guided-tour-historic-istanbul.webp`. The gallery opens from the cover and thumbnail strip.
