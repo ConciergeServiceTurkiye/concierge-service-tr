@@ -8,6 +8,7 @@ Recommended format: WebP. Keep the exact filenames below.
 - guided-tours-istanbul-hero.webp
 
 ## Tour cards
+- all-inclusive-best-of-istanbul-cover.webp (new Best of Istanbul tour modal/card cover)
 - full-day-private-guided-historic-istanbul.webp
 - all-inclusive-best-of-istanbul.webp
 - istanbul-private-tour-for-kids.webp
