@@ -233,3 +233,31 @@
 /* Keep the tour detail and photo overlays above the site navigation. */
 .gt-gallery-modal{z-index:61000}
 .gt-tour-modal .gt-tour-dialog{scrollbar-gutter:stable}
+
+/* Premium champagne-gold scrollbar for the tour detail and gallery overlays */
+.gt-tour-dialog,
+.gt-gallery-dialog{
+  scrollbar-width:thin;
+  scrollbar-color:#d4af55 #191814;
+}
+.gt-tour-dialog::-webkit-scrollbar,
+.gt-gallery-dialog::-webkit-scrollbar{
+  width:9px;
+  height:9px;
+}
+.gt-tour-dialog::-webkit-scrollbar-track,
+.gt-gallery-dialog::-webkit-scrollbar-track{
+  background:#191814;
+  border-radius:10px;
+}
+.gt-tour-dialog::-webkit-scrollbar-thumb,
+.gt-gallery-dialog::-webkit-scrollbar-thumb{
+  background:linear-gradient(180deg,#f0d98a 0%,#d4af55 48%,#9f792d 100%);
+  border:2px solid #191814;
+  border-radius:10px;
+}
+.gt-tour-dialog::-webkit-scrollbar-thumb:hover,
+.gt-gallery-dialog::-webkit-scrollbar-thumb:hover{
+  background:linear-gradient(180deg,#f8e8ad 0%,#e6c66c 48%,#b88e3b 100%);
+}
+
