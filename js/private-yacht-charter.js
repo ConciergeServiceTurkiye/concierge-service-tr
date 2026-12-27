@@ -124,7 +124,7 @@
     let hourlyRate=0;
     if(yacht==='Luxury 2')hourlyRate=200;
     if(yacht==='Luxury 3')hourlyRate=250;
-    if(yacht==='Luxury 5')hourlyRate=300;
+    if(yacht==='Luxury 5')hourlyRate=guests<=12?300:guests<=20?350:400;
     if(!hourlyRate||guests<1){
       priceTotal.textContent='Select yacht and guest count';
       priceBreakdown.innerHTML='';
