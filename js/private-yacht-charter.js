@@ -122,9 +122,9 @@
     const hoursText=durationInput.value||'2 hours';
     const hours=hoursText==='5+ hours'?5:Number.parseInt(hoursText,10)||2;
     let hourlyRate=0;
-    if(yacht==='Luxury 2')hourlyRate=150;
-    if(yacht==='Luxury 3')hourlyRate=200;
-    if(yacht==='Luxury 5')hourlyRate=guests<=12?250:guests<=20?275:300;
+    if(yacht==='Luxury 2')hourlyRate=200;
+    if(yacht==='Luxury 3')hourlyRate=250;
+    if(yacht==='Luxury 5')hourlyRate=300;
     if(!hourlyRate||guests<1){
       priceTotal.textContent='Select yacht and guest count';
       priceBreakdown.innerHTML='';
