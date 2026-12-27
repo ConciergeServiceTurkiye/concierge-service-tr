@@ -108,7 +108,7 @@
   const priceTotal = document.getElementById('yachtTotalPrice');
   const priceBreakdown = document.getElementById('yachtPriceBreakdown');
   const extrasPrice = {
-    'Set menu': {type:'perGuest', price:35},
+    'Set menu': {type:'perGuest', price:50},
     'Aperitif selection': {type:'perGuest', price:35},
     'Bringing outside food or drinks': {type:'outside'},
     'Bridge laser message': {type:'fixed', price:100},
@@ -122,9 +122,9 @@
     const hoursText=durationInput.value||'2 hours';
     const hours=hoursText==='5+ hours'?5:Number.parseInt(hoursText,10)||2;
     let hourlyRate=0;
-    if(yacht==='Luxury 2')hourlyRate=90;
-    if(yacht==='Luxury 3')hourlyRate=110;
-    if(yacht==='Luxury 5')hourlyRate=guests<=12?150:guests<=20?175:200;
+    if(yacht==='Luxury 2')hourlyRate=150;
+    if(yacht==='Luxury 3')hourlyRate=200;
+    if(yacht==='Luxury 5')hourlyRate=guests<=12?250:guests<=20?275:300;
     if(!hourlyRate||guests<1){
       priceTotal.textContent='Select yacht and guest count';
       priceBreakdown.innerHTML='';
@@ -141,8 +141,8 @@
       if(rule.type==='perGuest'){amount=rule.price*guests;description+=' (€'+rule.price+' × '+guests+' guests)';}
       else if(rule.type==='fixed'){amount=rule.price;}
       else if(rule.type==='outside'){
-        amount=yacht==='Luxury 5'?(guests>10?5*guests:0):50;
-        description=amount?('Outside food/drinks service fee'+(yacht==='Luxury 5'?' (€5 × '+guests+' guests)':'')):'Outside food/drinks service fee (no fee for this group size)';
+        amount=yacht==='Luxury 5'?(guests>10?50+5*guests:50):50;
+        description=yacht==='Luxury 5'?(guests>10?'Outside food/drinks service fee (€50 booking fee + €5 × '+guests+' guests)':'Outside food/drinks service fee (€50 booking fee)'):'Outside food/drinks service fee (€50 per booking)';
       }
       total+=amount;lines.push([description,amount]);
     });
